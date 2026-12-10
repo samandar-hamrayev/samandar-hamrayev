@@ -28,10 +28,10 @@ POS/ERP integrations, background processing and the infrastructure to ship them.
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**semantic-doc-search**](https://github.com/samandar-hamrayev/semantic-doc-search) | Meaning-based search over Uzbek PDFs (Latin + Cyrillic): hybrid vector + full-text retrieval, the most relevant sentence highlighted by meaning, background indexing with progress, model choice backed by an eval set (recall@10, MRR), smoke-tested on amd64 in CI | Django · PostgreSQL + pgvector · bge-m3 · Celery · HTMX · Docker |
 | [**ai-agent**](https://github.com/samandar-hamrayev/ai-agent) | ReAct agent on the Claude API, built from scratch: token streaming, parallel tool calls, human-in-the-loop approvals, per-run token cost, evals, Redis + ChromaDB memory | FastAPI · Claude API · Redis · ChromaDB · PostgreSQL |
-| [**ecommerce-drf-api**](https://github.com/samandar-hamrayev/ecommerce-drf-api) | E-commerce API with transactional checkout (row locks, price snapshots) and **Click SHOP-API + Payme Merchant API** callbacks with signature checks and idempotency | Django · DRF · PostgreSQL · Docker |
 | [**my-tunnel**](https://github.com/samandar-hamrayev/my-tunnel) | Self-hosted ngrok-style tunnel: public requests multiplexed over one authenticated WebSocket, with timeouts, reconnects and e2e tests | FastAPI · asyncio · WebSocket · httpx |
+| [**semantic-doc-search**](https://github.com/samandar-hamrayev/semantic-doc-search) | Meaning-based search over Uzbek PDFs (Latin + Cyrillic): hybrid vector + full-text retrieval, the most relevant sentence highlighted by meaning, background indexing with progress, model choice backed by an eval set (recall@10, MRR), smoke-tested on amd64 in CI | Django · PostgreSQL + pgvector · bge-m3 · Celery · HTMX · Docker |
+| [**ecommerce-drf-api**](https://github.com/samandar-hamrayev/ecommerce-drf-api) | E-commerce API with transactional checkout (row locks, price snapshots) and **Click SHOP-API + Payme Merchant API** callbacks with signature checks and idempotency | Django · DRF · PostgreSQL · Docker |
 | [**Academic-Summarizer**](https://github.com/samandar-hamrayev/Academic-Summarizer) | Research PDF → structured AI summary (EN/RU/UZ), PDF/DOCX export, expiring share links, per-user isolation | Django · Groq / Llama 3.3 · PostgreSQL · nginx |
 | [**edu-help-bot**](https://github.com/samandar-hamrayev/edu-help-bot) | Student Q&A bot with a Django admin; answers delivered through an outbox with retries and status tracking | aiogram 3 · Django · PostgreSQL · Docker |
 
